@@ -1,0 +1,17 @@
+=== METRICAS DE CLASSIFICACAO ===
+
+Accuracy : 0.7083
+Precision: 0.7139
+Recall : 0.7083
+F1-Score : 0.7099
+
+=== CLASSIFICATION REPORT ===
+
+              precision    recall  f1-score   support
+
+          -1       0.64      0.70      0.67        10
+           1       0.77      0.71      0.74        14
+
+    accuracy                           0.71        24
+   macro avg       0.70      0.71      0.70        24
+weighted avg       0.71      0.71      0.71        24
